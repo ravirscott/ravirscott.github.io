@@ -1,0 +1,13 @@
+{
+  "name": "RAVISH — Ravir Scott | रविश कश्यप",
+  "short_name": "RAVISH",
+  "description": "One Mind. Two Identities. Infinite Creativity.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1414F0",
+  "theme_color": "#1414F0",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
