@@ -1,0 +1,328 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 1px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 1px);
+  --radius-xl: calc(var(--radius) + 2px);
+  --radius-2xl: calc(var(--radius) + 3px);
+  --radius-3xl: calc(var(--radius) + 4px);
+  --radius-4xl: calc(var(--radius) + 5px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-ink: var(--ink);
+  --color-glow: var(--glow);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --font-display: "Instrument Serif", "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-cutting: "Zen Dots", "Michroma", "JetBrains Mono", sans-serif;
+  --font-serif: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-hand: "JetBrains Mono", ui-monospace, monospace;
+  --font-hi-display: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  --font-hi-serif: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  --font-hi-sans: "Mukta", "Noto Sans Devanagari", sans-serif;
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --shadow-glow: none;
+}
+
+:root {
+  --radius: 0.125rem;
+  /* Electric blue field — Nous / Hermes skin inspired */
+  --background: #1414f0;
+  --foreground: #f4f4ff;
+  --card: #0a0a8c;
+  --card-foreground: #f4f4ff;
+  --popover: #0a0a8c;
+  --popover-foreground: #f4f4ff;
+  --primary: #f4f4ff;
+  --primary-foreground: #1414f0;
+  --secondary: #0a0a8c;
+  --secondary-foreground: #f4f4ff;
+  --muted: #0a0a8c;
+  --muted-foreground: #c9d1d9;
+  --accent: #f4f4ff;
+  --accent-foreground: #1414f0;
+  --destructive: #ef5350;
+  --destructive-foreground: #f4f4ff;
+  --ok: #4caf50;
+  --warn: #ffa726;
+  --border: rgb(244 244 255 / 30%);
+  --input: rgb(244 244 255 / 38%);
+  --ring: rgb(244 244 255 / 65%);
+  --ink: #c9d1d9;
+  --glow: rgb(10 10 140 / 55%);
+  --halftone: rgb(244 244 255 / 12%);
+  --grid-line: rgb(244 244 255 / 7%);
+}
+
+.light {
+  --background: #f4f4ff;
+  --foreground: #0a0a8c;
+  --card: #ffffff;
+  --card-foreground: #0a0a8c;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a8c;
+  --primary: #1414f0;
+  --primary-foreground: #f4f4ff;
+  --secondary: #e6e6ff;
+  --secondary-foreground: #0a0a8c;
+  --muted: #e6e6ff;
+  --muted-foreground: rgb(10 10 140 / 72%);
+  --accent: #1414f0;
+  --accent-foreground: #f4f4ff;
+  --destructive: #ef5350;
+  --destructive-foreground: #ffffff;
+  --ok: #2e7d32;
+  --warn: #b26a00;
+  --border: rgb(20 20 240 / 28%);
+  --input: rgb(20 20 240 / 34%);
+  --ring: rgb(20 20 240 / 55%);
+  --ink: rgb(10 10 140 / 65%);
+  --glow: rgb(20 20 240 / 18%);
+  --halftone: rgb(20 20 240 / 12%);
+  --grid-line: rgb(20 20 240 / 8%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+/* Global screen-print voice: everything renders in capitals (unlayered so it wins over utilities) */
+body,
+body *:not(script):not(style) {
+  text-transform: uppercase;
+}
+
+input,
+textarea,
+select {
+  text-transform: uppercase;
+}
+
+input::placeholder,
+textarea::placeholder {
+  text-transform: uppercase;
+}
+
+
+
+/* Hindi identity: one clean Devanagari family everywhere (unlayered so it wins over utilities) */
+html[lang="hi"] body,
+html[lang="hi"] .font-sans {
+  font-family: var(--font-hi-sans);
+}
+
+html[lang="hi"] .font-hand,
+html[lang="hi"] .font-display,
+html[lang="hi"] .font-hi-display,
+html[lang="hi"] .font-serif {
+  font-family: var(--font-hi-display);
+  letter-spacing: normal;
+}
+
+/* Flat, hard-edged panel — no glass, no glow */
+@utility panel {
+  position: relative;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  border: 1px solid var(--border);
+}
+
+/* legacy alias so every surface stays consistent */
+@utility glass {
+  position: relative;
+  background: color-mix(in srgb, var(--card) 82%, transparent);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+}
+
+@utility rule {
+  height: 1px;
+  background: var(--border);
+}
+
+@utility hairline {
+  background: var(--border);
+}
+
+@utility mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+/* dot-screen texture, screen-printed feel */
+@utility halftone {
+  background-image: radial-gradient(var(--halftone) 1px, transparent 1.2px);
+  background-size: 4px 4px;
+}
+
+@utility blueprint {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility spotlight {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility veil {
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--background) 0%, transparent),
+    color-mix(in srgb, var(--background) 92%, transparent)
+  );
+}
+
+/* crisp hover: border shift + 2px lift, no glow */
+@utility lift {
+  transition:
+    transform 0.16s linear,
+    border-color 0.16s linear,
+    background-color 0.16s linear;
+  &:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--foreground) 70%, transparent);
+  }
+}
+
+@utility glow-hover {
+  transition:
+    transform 0.16s linear,
+    border-color 0.16s linear,
+    background-color 0.16s linear;
+  &:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--foreground) 70%, transparent);
+  }
+}
+
+/* duotone treatment for photography so art reads as screen-printed blue */
+@utility duotone {
+  filter: grayscale(1) contrast(1.9) brightness(1.22) saturate(0);
+  mix-blend-mode: screen;
+  opacity: 1;
+}
+
+.light .duotone {
+  mix-blend-mode: multiply;
+  filter: grayscale(1) contrast(2.4) brightness(1.05) invert(1);
+}
+
+/* 1-bit scanline dither laid over photography (Hermes/Nous screen-print look) */
+@utility dither {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      var(--background) 0 1px,
+      transparent 1px 3px
+    ),
+    radial-gradient(var(--background) 0.9px, transparent 1.1px);
+  background-size:
+    100% 3px,
+    3px 3px;
+  opacity: 0.4;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *:not(.marquee-track),
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  /* the sponsors strip must keep flowing, just gentler */
+  .marquee-track {
+    animation-duration: 40s !important;
+  }
+}
+
+
+/* soft blue screen-print tint for photography (books / projects / music art) */
+@utility tint-blue {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-color: var(--primary);
+  mix-blend-mode: color;
+  opacity: 0.35;
+}
+
+/* Non-copyable brand wordmark: blocks drag, selection, right-click save */
+.logo-lock {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  pointer-events: auto;
+}
+
+/* Horizontal marquee for the sponsors strip on mobile */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@utility marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@utility marquee-mask {
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
