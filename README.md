@@ -1,85 +1,29 @@
-<div align="center">
+# Welcome to your Lovable project
 
-# ✍️ Ravir Scott — Sketchbook
+This project was built with [Lovable](https://lovable.dev).
 
-*A handwritten digital sketchbook of ideas, code, music and stories.*
+## Build with Lovable
 
-![Sketchbook](https://ravirscott.github.io/sketch-hero.jpg)
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-</div>
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
----
+## Development
 
-## ☁️ Word Cloud
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-```text
-                          RAVIR SCOTT
-
-           MUSIC        ARTIST        AUTHOR
-     BIHAR        SONMA        CREATIVE
-
-      BLOGGER      WEBSITE      PORTFOLIO
-  DESIGN      UI/UX      FRONTEND      HTML
-
-      CSS      JAVASCRIPT      GITHUB
-   DEVELOPMENT      OPEN SOURCE
-
-     BOOKS      FILMS      SANGAM
-   LONE YET LOYAL      RAVIR'S WIRE
-
-     AI      AUTOMATION      CYBERSECURITY
-   TECHNOLOGY      RESEARCH      LEARNING
-
-      WRITING      STORYTELLING
-      SELF-MADE      INDEPENDENT
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
 ```
 
----
+## Built with
 
-## 📖 About
-
-**Ravir Scott — Sketchbook** is a personal creative archive where technology meets art.
-
-It contains:
-
-- 🎵 Independent Music
-- 💻 Web Development
-- 📚 Books & Writing
-- 🎬 Films
-- 🤖 AI Experiments
-- 🌐 Personal Projects
-
----
-
-## 🛠️ Built With
-
-- HTML5
-- CSS3
-- JavaScript
+- TanStack Start
+- TypeScript
+- React
 - Tailwind CSS
-- GitHub Pages
-
----
-
-## 🌍 Live Website
-
-➡️ https://ravirscott.github.io
-
----
-
-## 📬 Connect
-
-- 🌐 https://ravirscott.in
-- 💻 https://github.com/ravirscott
-- 🎵 https://band.link/ravirscott
-- 💼 https://www.linkedin.com/in/ravir-scott
-
----
-
-<div align="center">
-
-*"Every project starts as a sketch."*
-
-Made with ❤️ from Sonma, Begusarai, Bihar 🇮🇳
-
-</div>
